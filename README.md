@@ -4,10 +4,10 @@ Auto-updated iCalendar (`.ics`) subscription feed for planned and past [DuckDB r
 
 ## Subscribe
 
-* **iCalendar feed URL:** `https://noorts.github.io/duckdb-release-calendar/duckdb-releases.ics`
-* **Apple Calendar / Webcal:** `webcal://noorts.github.io/duckdb-release-calendar/duckdb-releases.ics`
-* **Google Calendar:** [Add via URL](https://calendar.google.com/calendar/render?cid=webcal://noorts.github.io/duckdb-release-calendar/duckdb-releases.ics)
-* **Overview page:** https://noorts.github.io/duckdb-release-calendar/
+* **iCalendar feed URL:** `https://duckdb-release-calendar.noorts.me/releases.ics`
+* **Apple Calendar / Webcal:** `webcal://duckdb-release-calendar.noorts.me/releases.ics`
+* **Google Calendar:** [Add via URL](https://calendar.google.com/calendar/render?cid=webcal://duckdb-release-calendar.noorts.me/releases.ics)
+* **Overview page:** https://duckdb-release-calendar.noorts.me/
 
 ## How It Works
 

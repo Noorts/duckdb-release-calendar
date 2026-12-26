@@ -31,9 +31,9 @@ DEFAULT_UPCOMING_URL = (
 )
 DEFAULT_PAST_CSV_URL = "https://duckdb.org/data/duckdb-releases.csv"
 RELEASE_CALENDAR_URL = "https://duckdb.org/release_calendar"
-UID_DOMAIN = "duckdb-release-calendar.noorts.github.io"
-PAGES_BASE_URL = "https://noorts.github.io/duckdb-release-calendar"
-ICS_FILENAME = "duckdb-releases.ics"
+UID_DOMAIN = "duckdb-release-calendar.noorts.me"
+PAGES_BASE_URL = "https://duckdb-release-calendar.noorts.me"
+ICS_FILENAME = "releases.ics"
 
 SCHEMA_VERSION = 1
 MIN_EXPECTED_PAST_RELEASES = 50

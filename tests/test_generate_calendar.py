@@ -212,7 +212,7 @@ class TestRFC5545Formatting(unittest.TestCase):
             up_file = tmp / "upcoming.json"
             past_file = tmp / "past.csv"
             state_file = tmp / "state.json"
-            ics_file = tmp / "docs" / "duckdb-releases.ics"
+            ics_file = tmp / "docs" / "releases.ics"
             html_file = tmp / "docs" / "index.html"
 
             up_file.write_text(
