@@ -1,0 +1,1201 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Noorts//DuckDB Release Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:DuckDB Release Calendar
+X-WR-CALNAME:DuckDB Release Calendar
+X-WR-CALDESC:Planned and past DuckDB releases from duckdb.org/release_calen
+ dar
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:duckdb-release-0.1.0@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20190627
+DTEND;VALUE=DATE:20190628
+SUMMARY:DuckDB v0.1.0
+DESCRIPTION:DuckDB v0.1.0 released on 2019-06-27.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v0.1.0\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.1.0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.1.1@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20190924
+DTEND;VALUE=DATE:20190925
+SUMMARY:DuckDB v0.1.1
+DESCRIPTION:DuckDB v0.1.1 released on 2019-09-24.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v0.1.1\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.1.1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.1.2@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20200106
+DTEND;VALUE=DATE:20200107
+SUMMARY:DuckDB v0.1.2
+DESCRIPTION:DuckDB v0.1.2 released on 2020-01-06.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v0.1.2\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.1.2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.1.3@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20200203
+DTEND;VALUE=DATE:20200204
+SUMMARY:DuckDB v0.1.3
+DESCRIPTION:DuckDB v0.1.3 released on 2020-02-03.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v0.1.3\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.1.3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.1.5@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20200302
+DTEND;VALUE=DATE:20200303
+SUMMARY:DuckDB v0.1.5
+DESCRIPTION:DuckDB v0.1.5 released on 2020-03-02.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v0.1.5\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.1.5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.1.6@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20200405
+DTEND;VALUE=DATE:20200406
+SUMMARY:DuckDB v0.1.6
+DESCRIPTION:DuckDB v0.1.6 released on 2020-04-05.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v0.1.6\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.1.6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.1.7@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20200504
+DTEND;VALUE=DATE:20200505
+SUMMARY:DuckDB v0.1.7
+DESCRIPTION:DuckDB v0.1.7 released on 2020-05-04.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v0.1.7\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.1.7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.1.8@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20200529
+DTEND;VALUE=DATE:20200530
+SUMMARY:DuckDB v0.1.8
+DESCRIPTION:DuckDB v0.1.8 released on 2020-05-29.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v0.1.8\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.1.8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.1.9@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20200619
+DTEND;VALUE=DATE:20200620
+SUMMARY:DuckDB v0.1.9
+DESCRIPTION:DuckDB v0.1.9 released on 2020-06-19.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v0.1.9\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.1.9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.2.0@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20200723
+DTEND;VALUE=DATE:20200724
+SUMMARY:DuckDB v0.2.0
+DESCRIPTION:DuckDB v0.2.0 released on 2020-07-23.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v0.2.0\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.2.0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.2.1@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20200829
+DTEND;VALUE=DATE:20200830
+SUMMARY:DuckDB v0.2.1
+DESCRIPTION:DuckDB v0.2.1 released on 2020-08-29.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v0.2.1\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.2.1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.2.2@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20201101
+DTEND;VALUE=DATE:20201102
+SUMMARY:DuckDB v0.2.2 "Clypeata"
+DESCRIPTION:DuckDB v0.2.2 "Clypeata" released on 2020-11-01.\nNamed after: 
+ Spatula clypeata (Northern shoveler).\n\nGitHub release: https://github.co
+ m/duckdb/duckdb/releases/tag/v0.2.2\n\nRelease calendar: https://duckdb.or
+ g/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.2.2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.2.3@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20201203
+DTEND;VALUE=DATE:20201204
+SUMMARY:DuckDB v0.2.3 "Serrator"
+DESCRIPTION:DuckDB v0.2.3 "Serrator" released on 2020-12-03.\nNamed after: 
+ Mergus serrator (Red-breasted merganser).\n\nGitHub release: https://githu
+ b.com/duckdb/duckdb/releases/tag/v0.2.3\n\nRelease calendar: https://duckd
+ b.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.2.3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.2.4@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20210202
+DTEND;VALUE=DATE:20210203
+SUMMARY:DuckDB v0.2.4 "Jubata"
+DESCRIPTION:DuckDB v0.2.4 "Jubata" released on 2021-02-02.\nNamed after: Ch
+ enonetta jubata (Australian wood duck).\n\nGitHub release: https://github.
+ com/duckdb/duckdb/releases/tag/v0.2.4\n\nRelease calendar: https://duckdb.
+ org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.2.4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.2.5@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20210310
+DTEND;VALUE=DATE:20210311
+SUMMARY:DuckDB v0.2.5 "Falcata"
+DESCRIPTION:DuckDB v0.2.5 "Falcata" released on 2021-03-10.\nNamed after: M
+ areca falcata (Falcated duck).\n\nGitHub release: https://github.com/duckd
+ b/duckdb/releases/tag/v0.2.5\n\nRelease calendar: https://duckdb.org/relea
+ se_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.2.5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.2.6@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20210508
+DTEND;VALUE=DATE:20210509
+SUMMARY:DuckDB v0.2.6 "Jamaicensis"
+DESCRIPTION:DuckDB v0.2.6 "Jamaicensis" released on 2021-05-08.\nNamed afte
+ r: Oxyura jamaicensis (Blue-billed ruddy duck).\n\nGitHub release: https:/
+ /github.com/duckdb/duckdb/releases/tag/v0.2.6\n\nRelease calendar: https:/
+ /duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.2.6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.2.7@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20210614
+DTEND;VALUE=DATE:20210615
+SUMMARY:DuckDB v0.2.7 "Mollissima"
+DESCRIPTION:DuckDB v0.2.7 "Mollissima" released on 2021-06-14.\nNamed after
+ : Somateria mollissima (Common eider).\n\nGitHub release: https://github.c
+ om/duckdb/duckdb/releases/tag/v0.2.7\n\nRelease calendar: https://duckdb.o
+ rg/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.2.7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.2.8@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20210802
+DTEND;VALUE=DATE:20210803
+SUMMARY:DuckDB v0.2.8 "Ceruttii"
+DESCRIPTION:DuckDB v0.2.8 "Ceruttii" released on 2021-08-02.\nNamed after: 
+ Histrionicus ceruttii.\n\nGitHub release: https://github.com/duckdb/duckdb
+ /releases/tag/v0.2.8\n\nRelease calendar: https://duckdb.org/release_calen
+ dar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.2.8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.2.9@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20210906
+DTEND;VALUE=DATE:20210907
+SUMMARY:DuckDB v0.2.9 "Platyrhynchos"
+DESCRIPTION:DuckDB v0.2.9 "Platyrhynchos" released on 2021-09-06.\nNamed af
+ ter: Anas platyrhynchos (Mallard).\n\nGitHub release: https://github.com/d
+ uckdb/duckdb/releases/tag/v0.2.9\n\nRelease calendar: https://duckdb.org/r
+ elease_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.2.9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.3.0@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20211006
+DTEND;VALUE=DATE:20211007
+SUMMARY:DuckDB v0.3.0 "Gracilis"
+DESCRIPTION:DuckDB v0.3.0 "Gracilis" released on 2021-10-06.\nNamed after: 
+ Anas gracilis (Grey teal).\n\nGitHub release: https://github.com/duckdb/du
+ ckdb/releases/tag/v0.3.0\n\nRelease calendar: https://duckdb.org/release_c
+ alendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.3.0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.3.1@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20211116
+DTEND;VALUE=DATE:20211117
+SUMMARY:DuckDB v0.3.1 "Spectabilis"
+DESCRIPTION:DuckDB v0.3.1 "Spectabilis" released on 2021-11-16.\nNamed afte
+ r: Somateria spectabilis (King eider).\n\nGitHub release: https://github.c
+ om/duckdb/duckdb/releases/tag/v0.3.1\n\nRelease calendar: https://duckdb.o
+ rg/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.3.1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.3.2@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20220207
+DTEND;VALUE=DATE:20220208
+SUMMARY:DuckDB v0.3.2 "Gibberifrons"
+DESCRIPTION:DuckDB v0.3.2 "Gibberifrons" released on 2022-02-07.\nNamed aft
+ er: Anas gibberifrons (Sunda teal).\n\nGitHub release: https://github.com/
+ duckdb/duckdb/releases/tag/v0.3.2\n\nRelease calendar: https://duckdb.org/
+ release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.3.2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.3.3@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20220411
+DTEND;VALUE=DATE:20220412
+SUMMARY:DuckDB v0.3.3 "Sansaniensis"
+DESCRIPTION:DuckDB v0.3.3 "Sansaniensis" released on 2022-04-11.\nNamed aft
+ er: Chenoanas sansaniensis.\n\nGitHub release: https://github.com/duckdb/d
+ uckdb/releases/tag/v0.3.3\n\nRelease calendar: https://duckdb.org/release_
+ calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.3.3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.3.4@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20220425
+DTEND;VALUE=DATE:20220426
+SUMMARY:DuckDB v0.3.4
+DESCRIPTION:DuckDB v0.3.4 released on 2022-04-25.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v0.3.4\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.3.4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.4.0@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20220620
+DTEND;VALUE=DATE:20220621
+SUMMARY:DuckDB v0.4.0 "Ferruginea"
+DESCRIPTION:DuckDB v0.4.0 "Ferruginea" released on 2022-06-20.\nNamed after
+ : Oxyura ferruginea (Andean duck).\n\nGitHub release: https://github.com/d
+ uckdb/duckdb/releases/tag/v0.4.0\n\nRelease calendar: https://duckdb.org/r
+ elease_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.4.0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.5.0@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20220905
+DTEND;VALUE=DATE:20220906
+SUMMARY:DuckDB v0.5.0 "Pulchellus"
+DESCRIPTION:DuckDB v0.5.0 "Pulchellus" released on 2022-09-05.\nNamed after
+ : Nettapus pulchellus (Green pygmy goose).\n\nGitHub release: https://gith
+ ub.com/duckdb/duckdb/releases/tag/v0.5.0\n\nRelease calendar: https://duck
+ db.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.5.0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.5.1@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20220919
+DTEND;VALUE=DATE:20220920
+SUMMARY:DuckDB v0.5.1
+DESCRIPTION:DuckDB v0.5.1 released on 2022-09-19.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v0.5.1\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.5.1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.6.0@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20221114
+DTEND;VALUE=DATE:20221115
+SUMMARY:DuckDB v0.6.0 "Oxyura"
+DESCRIPTION:DuckDB v0.6.0 "Oxyura" released on 2022-11-14.\nNamed after: Ox
+ yura leucocephala (White-headed duck).\n\nAnnouncement: https://duckdb.org
+ /2022/11/14/announcing-duckdb-060\nGitHub release: https://github.com/duck
+ db/duckdb/releases/tag/v0.6.0\n\nRelease calendar: https://duckdb.org/rele
+ ase_calendar
+URL:https://duckdb.org/2022/11/14/announcing-duckdb-060
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.6.1@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20221206
+DTEND;VALUE=DATE:20221207
+SUMMARY:DuckDB v0.6.1
+DESCRIPTION:DuckDB v0.6.1 released on 2022-12-06.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v0.6.1\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.6.1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.7.0@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20230213
+DTEND;VALUE=DATE:20230214
+SUMMARY:DuckDB v0.7.0 "Labradorius"
+DESCRIPTION:DuckDB v0.7.0 "Labradorius" released on 2023-02-13.\nNamed afte
+ r: Camptorhynchus labradorius (Labrador duck).\n\nAnnouncement: https://du
+ ckdb.org/2023/02/13/announcing-duckdb-070\nGitHub release: https://github.
+ com/duckdb/duckdb/releases/tag/v0.7.0\n\nRelease calendar: https://duckdb.
+ org/release_calendar
+URL:https://duckdb.org/2023/02/13/announcing-duckdb-070
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.7.1@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20230227
+DTEND;VALUE=DATE:20230228
+SUMMARY:DuckDB v0.7.1
+DESCRIPTION:DuckDB v0.7.1 released on 2023-02-27.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v0.7.1\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.7.1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.8.0@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20230517
+DTEND;VALUE=DATE:20230518
+SUMMARY:DuckDB v0.8.0 "Fulvigula"
+DESCRIPTION:DuckDB v0.8.0 "Fulvigula" released on 2023-05-17.\nNamed after:
+  Anas fulvigula (Mottled duck).\n\nAnnouncement: https://duckdb.org/2023/0
+ 5/17/announcing-duckdb-080\nGitHub release: https://github.com/duckdb/duck
+ db/releases/tag/v0.8.0\n\nRelease calendar: https://duckdb.org/release_cal
+ endar
+URL:https://duckdb.org/2023/05/17/announcing-duckdb-080
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.8.1@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20230613
+DTEND;VALUE=DATE:20230614
+SUMMARY:DuckDB v0.8.1
+DESCRIPTION:DuckDB v0.8.1 released on 2023-06-13.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v0.8.1\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.8.1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.9.0@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20230926
+DTEND;VALUE=DATE:20230927
+SUMMARY:DuckDB v0.9.0 "Undulata"
+DESCRIPTION:DuckDB v0.9.0 "Undulata" released on 2023-09-26.\nNamed after: 
+ Anas undulata (Yellow-billed duck).\n\nAnnouncement: https://duckdb.org/20
+ 23/09/26/announcing-duckdb-090\nGitHub release: https://github.com/duckdb/
+ duckdb/releases/tag/v0.9.0\n\nRelease calendar: https://duckdb.org/release
+ _calendar
+URL:https://duckdb.org/2023/09/26/announcing-duckdb-090
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.9.1@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20231011
+DTEND;VALUE=DATE:20231012
+SUMMARY:DuckDB v0.9.1
+DESCRIPTION:DuckDB v0.9.1 released on 2023-10-11.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v0.9.1\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.9.1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.9.2@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20231114
+DTEND;VALUE=DATE:20231115
+SUMMARY:DuckDB v0.9.2
+DESCRIPTION:DuckDB v0.9.2 released on 2023-11-14.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v0.9.2\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.9.2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.10.0@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20240213
+DTEND;VALUE=DATE:20240214
+SUMMARY:DuckDB v0.10.0 "Fusca"
+DESCRIPTION:DuckDB v0.10.0 "Fusca" released on 2024-02-13.\nNamed after: Me
+ lanitta fusca (Velvet scoter).\nEnd of life: 2024-06-03.\n\nAnnouncement: 
+ https://duckdb.org/2024/02/13/announcing-duckdb-0100\nGitHub release: http
+ s://github.com/duckdb/duckdb/releases/tag/v0.10.0\n\nRelease calendar: htt
+ ps://duckdb.org/release_calendar
+URL:https://duckdb.org/2024/02/13/announcing-duckdb-0100
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.10.1@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20240318
+DTEND;VALUE=DATE:20240319
+SUMMARY:DuckDB v0.10.1
+DESCRIPTION:DuckDB v0.10.1 released on 2024-03-18.\n\nGitHub release: https
+ ://github.com/duckdb/duckdb/releases/tag/v0.10.1\n\nRelease calendar: http
+ s://duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.10.1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.10.2@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20240417
+DTEND;VALUE=DATE:20240418
+SUMMARY:DuckDB v0.10.2
+DESCRIPTION:DuckDB v0.10.2 released on 2024-04-17.\n\nGitHub release: https
+ ://github.com/duckdb/duckdb/releases/tag/v0.10.2\n\nRelease calendar: http
+ s://duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.10.2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-0.10.3@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20240522
+DTEND;VALUE=DATE:20240523
+SUMMARY:DuckDB v0.10.3
+DESCRIPTION:DuckDB v0.10.3 released on 2024-05-22.\n\nGitHub release: https
+ ://github.com/duckdb/duckdb/releases/tag/v0.10.3\n\nRelease calendar: http
+ s://duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v0.10.3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-1.0.0@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20240603
+DTEND;VALUE=DATE:20240604
+SUMMARY:DuckDB v1.0.0 "Nivis"
+DESCRIPTION:DuckDB v1.0.0 "Nivis" released on 2024-06-03.\nNamed after: Ana
+ s nivis (Snow duck).\nEnd of life: 2024-09-09.\n\nAnnouncement: https://du
+ ckdb.org/2024/06/03/announcing-duckdb-100\nGitHub release: https://github.
+ com/duckdb/duckdb/releases/tag/v1.0.0\n\nRelease calendar: https://duckdb.
+ org/release_calendar
+URL:https://duckdb.org/2024/06/03/announcing-duckdb-100
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-1.1.0@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20240909
+DTEND;VALUE=DATE:20240910
+SUMMARY:DuckDB v1.1.0 "Eatoni"
+DESCRIPTION:DuckDB v1.1.0 "Eatoni" released on 2024-09-09.\nNamed after: An
+ as eatoni (Eaton's pintail).\nEnd of life: 2025-02-05.\n\nAnnouncement: ht
+ tps://duckdb.org/2024/09/09/announcing-duckdb-110\nGitHub release: https:/
+ /github.com/duckdb/duckdb/releases/tag/v1.1.0\n\nRelease calendar: https:/
+ /duckdb.org/release_calendar
+URL:https://duckdb.org/2024/09/09/announcing-duckdb-110
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-1.1.1@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20240924
+DTEND;VALUE=DATE:20240925
+SUMMARY:DuckDB v1.1.1
+DESCRIPTION:DuckDB v1.1.1 released on 2024-09-24.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v1.1.1\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v1.1.1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-1.1.2@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20241014
+DTEND;VALUE=DATE:20241015
+SUMMARY:DuckDB v1.1.2
+DESCRIPTION:DuckDB v1.1.2 released on 2024-10-14.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v1.1.2\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v1.1.2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-1.1.3@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20241104
+DTEND;VALUE=DATE:20241105
+SUMMARY:DuckDB v1.1.3
+DESCRIPTION:DuckDB v1.1.3 released on 2024-11-04.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v1.1.3\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v1.1.3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-1.2.0@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250205
+DTEND;VALUE=DATE:20250206
+SUMMARY:DuckDB v1.2.0 "Histrionicus"
+DESCRIPTION:DuckDB v1.2.0 "Histrionicus" released on 2025-02-05.\nNamed aft
+ er: Histrionicus histrionicus (Harlequin duck).\nEnd of life: 2025-05-21.\
+ n\nAnnouncement: https://duckdb.org/2025/02/05/announcing-duckdb-120\nGitH
+ ub release: https://github.com/duckdb/duckdb/releases/tag/v1.2.0\n\nReleas
+ e calendar: https://duckdb.org/release_calendar
+URL:https://duckdb.org/2025/02/05/announcing-duckdb-120
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-1.2.1@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250305
+DTEND;VALUE=DATE:20250306
+SUMMARY:DuckDB v1.2.1
+DESCRIPTION:DuckDB v1.2.1 released on 2025-03-05.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v1.2.1\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v1.2.1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-1.2.2@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250408
+DTEND;VALUE=DATE:20250409
+SUMMARY:DuckDB v1.2.2
+DESCRIPTION:DuckDB v1.2.2 released on 2025-04-08.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v1.2.2\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v1.2.2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-1.3.0@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250521
+DTEND;VALUE=DATE:20250522
+SUMMARY:DuckDB v1.3.0 "Ossivalis"
+DESCRIPTION:DuckDB v1.3.0 "Ossivalis" released on 2025-05-21.\nNamed after:
+  Bucephala ossivalis (Goldeneye duck).\nEnd of life: 2025-09-16.\n\nAnnoun
+ cement: https://duckdb.org/2025/05/21/announcing-duckdb-130\nGitHub releas
+ e: https://github.com/duckdb/duckdb/releases/tag/v1.3.0\n\nRelease calenda
+ r: https://duckdb.org/release_calendar
+URL:https://duckdb.org/2025/05/21/announcing-duckdb-130
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-1.3.1@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250616
+DTEND;VALUE=DATE:20250617
+SUMMARY:DuckDB v1.3.1
+DESCRIPTION:DuckDB v1.3.1 released on 2025-06-16.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v1.3.1\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v1.3.1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-1.3.2@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250708
+DTEND;VALUE=DATE:20250709
+SUMMARY:DuckDB v1.3.2
+DESCRIPTION:DuckDB v1.3.2 released on 2025-07-08.\n\nGitHub release: https:
+ //github.com/duckdb/duckdb/releases/tag/v1.3.2\n\nRelease calendar: https:
+ //duckdb.org/release_calendar
+URL:https://github.com/duckdb/duckdb/releases/tag/v1.3.2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-1.4.0@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20250916
+DTEND;VALUE=DATE:20250917
+SUMMARY:DuckDB v1.4.0 "Andium" (LTS)
+DESCRIPTION:DuckDB v1.4.0 "Andium" (LTS) released on 2025-09-16.\nNamed aft
+ er: Anas andium (Andean teal).\nEnd of life: 2026-11-17.\n\nAnnouncement: 
+ https://duckdb.org/2025/09/16/announcing-duckdb-140\nGitHub release: https
+ ://github.com/duckdb/duckdb/releases/tag/v1.4.0\n\nRelease calendar: https
+ ://duckdb.org/release_calendar
+URL:https://duckdb.org/2025/09/16/announcing-duckdb-140
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release,LTS
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-1.4.1@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20251007
+DTEND;VALUE=DATE:20251008
+SUMMARY:DuckDB v1.4.1 (LTS)
+DESCRIPTION:DuckDB v1.4.1 (LTS) released on 2025-10-07.\n\nAnnouncement: ht
+ tps://duckdb.org/2025/10/07/announcing-duckdb-141\nGitHub release: https:/
+ /github.com/duckdb/duckdb/releases/tag/v1.4.1\n\nRelease calendar: https:/
+ /duckdb.org/release_calendar
+URL:https://duckdb.org/2025/10/07/announcing-duckdb-141
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release,LTS
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-1.4.2@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20251112
+DTEND;VALUE=DATE:20251113
+SUMMARY:DuckDB v1.4.2 (LTS)
+DESCRIPTION:DuckDB v1.4.2 (LTS) released on 2025-11-12.\n\nAnnouncement: ht
+ tps://duckdb.org/2025/11/12/announcing-duckdb-142\nGitHub release: https:/
+ /github.com/duckdb/duckdb/releases/tag/v1.4.2\n\nRelease calendar: https:/
+ /duckdb.org/release_calendar
+URL:https://duckdb.org/2025/11/12/announcing-duckdb-142
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release,LTS
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-1.4.3@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20251209
+DTEND;VALUE=DATE:20251210
+SUMMARY:DuckDB v1.4.3 (LTS)
+DESCRIPTION:DuckDB v1.4.3 (LTS) released on 2025-12-09.\n\nAnnouncement: ht
+ tps://duckdb.org/2025/12/09/announcing-duckdb-143\nGitHub release: https:/
+ /github.com/duckdb/duckdb/releases/tag/v1.4.3\n\nRelease calendar: https:/
+ /duckdb.org/release_calendar
+URL:https://duckdb.org/2025/12/09/announcing-duckdb-143
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release,LTS
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-1.4.4@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260127
+DTEND;VALUE=DATE:20260128
+SUMMARY:DuckDB v1.4.4 (LTS)
+DESCRIPTION:DuckDB v1.4.4 (LTS) released on 2026-01-27.\n\nAnnouncement: ht
+ tps://duckdb.org/2026/01/26/announcing-duckdb-144\nGitHub release: https:/
+ /github.com/duckdb/duckdb/releases/tag/v1.4.4\n\nRelease calendar: https:/
+ /duckdb.org/release_calendar
+URL:https://duckdb.org/2026/01/26/announcing-duckdb-144
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release,LTS
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-1.5.0@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260309
+DTEND;VALUE=DATE:20260310
+SUMMARY:DuckDB v1.5.0 "Variegata"
+DESCRIPTION:DuckDB v1.5.0 "Variegata" released on 2026-03-09.\nNamed after:
+  Tadorna variegata (Paradise shelduck).\nEnd of life: 2027-03-01.\n\nAnnou
+ ncement: https://duckdb.org/2026/03/09/announcing-duckdb-150\nGitHub relea
+ se: https://github.com/duckdb/duckdb/releases/tag/v1.5.0\n\nRelease calend
+ ar: https://duckdb.org/release_calendar
+URL:https://duckdb.org/2026/03/09/announcing-duckdb-150
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-1.5.1@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260323
+DTEND;VALUE=DATE:20260324
+SUMMARY:DuckDB v1.5.1
+DESCRIPTION:DuckDB v1.5.1 released on 2026-03-23.\n\nAnnouncement: https://
+ duckdb.org/2026/03/23/announcing-duckdb-151\nGitHub release: https://githu
+ b.com/duckdb/duckdb/releases/tag/v1.5.1\n\nRelease calendar: https://duckd
+ b.org/release_calendar
+URL:https://duckdb.org/2026/03/23/announcing-duckdb-151
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-1.5.2@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260414
+SUMMARY:DuckDB v1.5.2
+DESCRIPTION:DuckDB v1.5.2 released on 2026-04-13.\n\nAnnouncement: https://
+ duckdb.org/2026/04/13/announcing-duckdb-152\nGitHub release: https://githu
+ b.com/duckdb/duckdb/releases/tag/v1.5.2\n\nRelease calendar: https://duckd
+ b.org/release_calendar
+URL:https://duckdb.org/2026/04/13/announcing-duckdb-152
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-1.5.3@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260521
+SUMMARY:DuckDB v1.5.3
+DESCRIPTION:DuckDB v1.5.3 released on 2026-05-20.\n\nAnnouncement: https://
+ duckdb.org/2026/05/20/announcing-duckdb-153\nGitHub release: https://githu
+ b.com/duckdb/duckdb/releases/tag/v1.5.3\n\nRelease calendar: https://duckd
+ b.org/release_calendar
+URL:https://duckdb.org/2026/05/20/announcing-duckdb-153
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-1.4.5@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260617
+DTEND;VALUE=DATE:20260618
+SUMMARY:DuckDB v1.4.5 (LTS)
+DESCRIPTION:DuckDB v1.4.5 (LTS) released on 2026-06-17.\n\nAnnouncement: ht
+ tps://duckdb.org/2026/06/17/announcing-duckdb-145\nGitHub release: https:/
+ /github.com/duckdb/duckdb/releases/tag/v1.4.5\n\nRelease calendar: https:/
+ /duckdb.org/release_calendar
+URL:https://duckdb.org/2026/06/17/announcing-duckdb-145
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release,LTS
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-1.5.4@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260617
+DTEND;VALUE=DATE:20260618
+SUMMARY:DuckDB v1.5.4
+DESCRIPTION:DuckDB v1.5.4 released on 2026-06-17.\n\nAnnouncement: https://
+ duckdb.org/2026/06/17/announcing-duckdb-154\nGitHub release: https://githu
+ b.com/duckdb/duckdb/releases/tag/v1.5.4\n\nRelease calendar: https://duckd
+ b.org/release_calendar
+URL:https://duckdb.org/2026/06/17/announcing-duckdb-154
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-1.5.5@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260723
+SUMMARY:DuckDB v1.5.5
+DESCRIPTION:DuckDB v1.5.5 released on 2026-07-22.\n\nAnnouncement: https://
+ duckdb.org/2026/07/22/announcing-duckdb-155\nGitHub release: https://githu
+ b.com/duckdb/duckdb/releases/tag/v1.5.5\n\nRelease calendar: https://duckd
+ b.org/release_calendar
+URL:https://duckdb.org/2026/07/22/announcing-duckdb-155
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-1.5.6@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:DuckDB v1.5.6
+DESCRIPTION:DuckDB v1.5.6 released on 2026-09-28.\n\nAnnouncement: https://
+ duckdb.org/2026/09/28/announcing-duckdb-156\nGitHub release: https://githu
+ b.com/duckdb/duckdb/releases/tag/v1.5.6\n\nRelease calendar: https://duckd
+ b.org/release_calendar
+URL:https://duckdb.org/2026/09/28/announcing-duckdb-156
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-2.0.0@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:DuckDB v2.0.0 "Cinnamon Teal" (LTS)
+DESCRIPTION:DuckDB v2.0.0 "Cinnamon Teal" (LTS) released on 2026-10-21.\nNa
+ med after: Spatula cyanoptera (Cinnamon teal).\nEnd of life: 2027-10-22.\n
+ \nAnnouncement: https://duckdb.org/2026/10/21/announcing-duckdb-200\nGitHu
+ b release: https://github.com/duckdb/duckdb/releases/tag/v2.0.0\n\nRelease
+  calendar: https://duckdb.org/release_calendar
+URL:https://duckdb.org/2026/10/21/announcing-duckdb-200
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release,LTS
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-2.0.1@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:DuckDB v2.0.1 (LTS)
+DESCRIPTION:DuckDB v2.0.1 (LTS) released on 2026-11-20.\n\nAnnouncement: ht
+ tps://duckdb.org/2026/11/20/announcing-duckdb-201\nGitHub release: https:/
+ /github.com/duckdb/duckdb/releases/tag/v2.0.1\n\nRelease calendar: https:/
+ /duckdb.org/release_calendar
+URL:https://duckdb.org/2026/11/20/announcing-duckdb-201
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Release,LTS
+END:VEVENT
+BEGIN:VEVENT
+UID:duckdb-release-2.0.2@duckdb-release-calendar.noorts.github.io
+DTSTAMP:20261226T143025Z
+CREATED:20261226T143025Z
+LAST-MODIFIED:20261226T143025Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:DuckDB v2.0.2 (Planned)
+DESCRIPTION:Tentative release of DuckDB v2.0.2.\nDates on the DuckDB releas
+ e calendar are tentative and may slip.\n\nRelease calendar: https://duckdb
+ .org/release_calendar
+URL:https://duckdb.org/release_calendar
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:DuckDB,Upcoming Release
+END:VEVENT
+END:VCALENDAR

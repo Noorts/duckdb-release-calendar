@@ -1,0 +1,95 @@
+name: Update DuckDB Release Calendar
+
+on:
+  schedule:
+    # Poll upstream once per day at 06:17 UTC (offset from :00 to avoid cron load spikes)
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/**"
+      - "tests/**"
+      - ".github/workflows/update-calendar.yml"
+      - "state.json"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "duckdb-release-calendar-pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      should_deploy: ${{ steps.commit.outputs.should_deploy }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Generate calendar feed
+        run: python3 scripts/generate_calendar.py
+
+      - name: Commit updated state and calendar
+        id: commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          changed="false"
+          if [[ -n "$(git status --porcelain state.json docs/)" ]]; then
+            git add state.json docs/
+            git commit -m "Update DuckDB release calendar"
+            git push
+            changed="true"
+          elif [[ "${{ github.event_name }}" == "schedule" ]]; then
+            # Public repos disable scheduled workflows after 60 days without commits.
+            last_commit_ts=$(git log -1 --format=%ct)
+            now_ts=$(date +%s)
+            age_days=$(( (now_ts - last_commit_ts) / 86400 ))
+            if (( age_days >= 45 )); then
+              git commit --allow-empty -m "Keep scheduled workflow active"
+              git push
+            fi
+          fi
+
+          if [[ "$changed" == "true" || "${{ github.event_name }}" != "schedule" ]]; then
+            echo "should_deploy=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "should_deploy=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Upload GitHub Pages artifact
+        if: steps.commit.outputs.should_deploy == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.should_deploy == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

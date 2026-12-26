@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DuckDB Release Calendar (.ics)</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --fg: #1f2328;
+      --muted: #59636e;
+      --bg: #ffffff;
+      --card: #f6f8fa;
+      --border: #d0d7de;
+      --accent: #0969da;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --fg: #e6edf3;
+        --muted: #8b949e;
+        --bg: #0d1117;
+        --card: #161b22;
+        --border: #30363d;
+        --accent: #58a6ff;
+      }
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      max-width: 760px;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+      line-height: 1.6;
+      color: var(--fg);
+      background: var(--bg);
+    }
+    a { color: var(--accent); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      margin: 1.25rem 0;
+    }
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 0.75rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.5rem 0.9rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--fg);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .btn:hover { border-color: var(--accent); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0.75rem 0 1.5rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.5rem 0.6rem;
+      border-bottom: 1px solid var(--border);
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.9em;
+    }
+    .muted { color: var(--muted); font-size: 0.92em; }
+  </style>
+</head>
+<body>
+  <h1>DuckDB Release Calendar</h1>
+  <p>
+    Auto-updated iCalendar (<code>.ics</code>) feed tracking planned and past
+    <a href="https://duckdb.org/release_calendar">DuckDB releases</a>, including recorded date slip history.
+  </p>
+
+  <div class="card">
+    <div><strong>Feed URL:</strong> <code>https://noorts.github.io/duckdb-release-calendar/duckdb-releases.ics</code></div>
+    <div class="buttons">
+      <a class="btn" href="webcal://noorts.github.io/duckdb-release-calendar/duckdb-releases.ics">Subscribe (Apple / Webcal)</a>
+      <a class="btn" href="https://calendar.google.com/calendar/render?cid=webcal://noorts.github.io/duckdb-release-calendar/duckdb-releases.ics" target="_blank" rel="noopener">Subscribe in Google Calendar</a>
+      <a class="btn" href="./duckdb-releases.ics">Download .ics</a>
+    </div>
+  </div>
+
+  <h2>Upcoming Releases</h2>
+  <table>
+    <thead>
+      <tr><th>Planned Date</th><th>Event</th></tr>
+    </thead>
+    <tbody>
+        <tr><td><code>2027-01-13</code></td><td>DuckDB v2.0.2 (Planned)</td></tr>
+    </tbody>
+  </table>
+    <h3>Tentative (No Exact Date Yet)</h3>
+    <ul>
+      <li><strong>Release 2.1.0</strong> — <code>H1 2027</code> (skipped until an exact YYYY-MM-DD date is posted)</li>
+    </ul>
+
+  <h2>Recent Past Releases</h2>
+  <table>
+    <thead>
+      <tr><th>Release Date</th><th>Version</th></tr>
+    </thead>
+    <tbody>
+        <tr><td><code>2026-11-20</code></td><td><a href="https://duckdb.org/2026/11/20/announcing-duckdb-201">DuckDB v2.0.1 (LTS)</a></td></tr>
+        <tr><td><code>2026-10-21</code></td><td><a href="https://duckdb.org/2026/10/21/announcing-duckdb-200">DuckDB v2.0.0 &quot;Cinnamon Teal&quot; (LTS)</a></td></tr>
+        <tr><td><code>2026-09-28</code></td><td><a href="https://duckdb.org/2026/09/28/announcing-duckdb-156">DuckDB v1.5.6</a></td></tr>
+        <tr><td><code>2026-07-22</code></td><td><a href="https://duckdb.org/2026/07/22/announcing-duckdb-155">DuckDB v1.5.5</a></td></tr>
+        <tr><td><code>2026-06-17</code></td><td><a href="https://duckdb.org/2026/06/17/announcing-duckdb-154">DuckDB v1.5.4</a></td></tr>
+        <tr><td><code>2026-06-17</code></td><td><a href="https://duckdb.org/2026/06/17/announcing-duckdb-145">DuckDB v1.4.5 (LTS)</a></td></tr>
+        <tr><td><code>2026-05-20</code></td><td><a href="https://duckdb.org/2026/05/20/announcing-duckdb-153">DuckDB v1.5.3</a></td></tr>
+        <tr><td><code>2026-04-13</code></td><td><a href="https://duckdb.org/2026/04/13/announcing-duckdb-152">DuckDB v1.5.2</a></td></tr>
+        <tr><td><code>2026-03-23</code></td><td><a href="https://duckdb.org/2026/03/23/announcing-duckdb-151">DuckDB v1.5.1</a></td></tr>
+        <tr><td><code>2026-03-09</code></td><td><a href="https://duckdb.org/2026/03/09/announcing-duckdb-150">DuckDB v1.5.0 &quot;Variegata&quot;</a></td></tr>
+        <tr><td><code>2026-01-27</code></td><td><a href="https://duckdb.org/2026/01/26/announcing-duckdb-144">DuckDB v1.4.4 (LTS)</a></td></tr>
+        <tr><td><code>2025-12-09</code></td><td><a href="https://duckdb.org/2025/12/09/announcing-duckdb-143">DuckDB v1.4.3 (LTS)</a></td></tr>
+        <tr><td><code>2025-11-12</code></td><td><a href="https://duckdb.org/2025/11/12/announcing-duckdb-142">DuckDB v1.4.2 (LTS)</a></td></tr>
+        <tr><td><code>2025-10-07</code></td><td><a href="https://duckdb.org/2025/10/07/announcing-duckdb-141">DuckDB v1.4.1 (LTS)</a></td></tr>
+        <tr><td><code>2025-09-16</code></td><td><a href="https://duckdb.org/2025/09/16/announcing-duckdb-140">DuckDB v1.4.0 &quot;Andium&quot; (LTS)</a></td></tr>
+    </tbody>
+  </table>
+
+  <p class="muted">
+    Generated automatically from
+    <a href="https://github.com/duckdb/duckdb-web/blob/main/_data/upcoming_releases.json">upcoming_releases.json</a>
+    and <a href="https://duckdb.org/data/duckdb-releases.csv">duckdb-releases.csv</a>.
+    Source on <a href="https://github.com/Noorts/duckdb-release-calendar">GitHub</a>.
+  </p>
+</body>
+</html>
